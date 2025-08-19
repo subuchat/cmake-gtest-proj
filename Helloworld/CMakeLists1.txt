@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.10) # Specifies the minimum required CMake version
+
+project(HelloWorld LANGUAGES CXX) # Defines the project name and the language(s) used
+
+# Add the source directory to search for source files
+# This is crucial for CMake to find files within 'src'
+# add_subdirectory(src)
+
+# add_executable(hello_world hello-world.cpp) # Creates an executable target named "hello_world" from "main.cpp"
+# Define a variable 'SOURCE_FILES' using set() to hold the source file(s).
+set(SOURCE_FILES src/hello-world.cpp) 
+
+add_executable(HelloWorld ${SOURCE_FILES}) # Creates an executable named 'HelloWorld' from the specified source files.
